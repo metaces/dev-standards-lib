@@ -1,0 +1,17 @@
+{
+    "name": "dev-standards-lib",
+    "version": "1.0.0",
+    "description": "Biblioteca interna para boas pr\u00e1ticas de desenvolvimento",
+    "main": "index.js",
+    "scripts": {
+        "prepare": "husky install",
+        "create-branch": "node scripts/create-branch.js",
+        "check-quality": "node scripts/check-quality.js"
+    },
+    "devDependencies": {
+        "husky": "^8.0.0",
+        "lint-staged": "^13.0.0",
+        "eslint": "^8.0.0",
+        "prettier": "^2.0.0"
+    }
+}
